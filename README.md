@@ -1,16 +1,35 @@
-## Hi there 👋
+# Junior Galdino
 
-<!--
-**juniorgald/juniorgald** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend com Java/Spring Boot, Node.js/TypeScript e Python — APIs REST,
+automação e IA aplicada. Análise e Desenvolvimento de Sistemas no IFPE
+Campus Garanhuns (5º período, conclusão prevista para julho de 2028),
+Garanhuns/PE, trabalho remoto.
 
-Here are some ideas to get you started:
+## Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Finanças AI** — API Java/Spring Boot em camadas com assistente
+  Spring AI (Tool Calling, voz e texto) e testes JUnit/Mockito.
+  https://github.com/juniorgald/financas-ai
+- **API Agenda Barbearia** — API REST Node.js/TypeScript/Express com
+  MongoDB (Mongoose), CRUD completo de agendamentos.
+  https://github.com/juniorgald/agenda-barbearia-api
+- **Disparador WhatsApp** — automação Python com Supabase (PostgreSQL)
+  e Z-API para mensagens personalizadas.
+  https://github.com/juniorgald/disparador-whatsapp
+- **Área Cafeteria** — cardápio digital e painel admin com Node/Express,
+  SQLite e autenticação JWT/bcrypt.
+  https://github.com/juniorgald/cafeteria-api
+
+Também participei de projeto de pesquisa financiado pela FACEPE
+(Proposta ARC-0533-1.03/24): monitoramento ambiental com Arduino/IoT,
+API e dashboard.
+
+## Stack
+
+Java 21 · Spring Boot · Spring AI · Node.js · TypeScript · Express ·
+Python · APIs REST · PostgreSQL · MySQL · SQLite · MongoDB · JWT ·
+JUnit/Mockito · Git
+
+## Contato
+
+LinkedIn: https://www.linkedin.com/in/cicero-galdino-aa5309402
